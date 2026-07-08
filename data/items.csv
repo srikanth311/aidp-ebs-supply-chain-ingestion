@@ -1,0 +1,49 @@
+ITEM_ID,ITEM_NUMBER,ITEM_DESCRIPTION,CATEGORY_ID,PRIMARY_UOM,BASE_UNIT_PRICE
+1,ITEM-00001,Gearbox assembly,1,EA,145000.00
+2,ITEM-00002,Bearing replacement set,2,EA,12500.00
+3,ITEM-00003,Hydraulic actuator,3,EA,28500.00
+4,ITEM-00004,Seal kit,4,EA,4200.00
+5,ITEM-00005,Motor controller,5,EA,22500.00
+6,ITEM-00006,Edge gateway,6,EA,3800.00
+7,ITEM-00007,Vibration sensor,1,EA,950.00
+8,ITEM-00008,Emissions sensor,2,EA,1400.00
+9,ITEM-00009,Pressure transmitter,3,EA,2200.00
+10,ITEM-00010,Flow meter,4,EA,4800.00
+11,ITEM-00011,Temperature probe,5,EA,620.00
+12,ITEM-00012,Control valve,6,EA,7600.00
+13,ITEM-00013,Safety harness,1,EA,450.00
+14,ITEM-00014,Gas detector,2,EA,980.00
+15,ITEM-00015,Protective enclosure,3,EA,1300.00
+16,ITEM-00016,Emergency light,4,EA,280.00
+17,ITEM-00017,Hydraulic hose set,5,EA,510.00
+18,ITEM-00018,Pressure regulator,6,EA,1850.00
+19,ITEM-00019,Pump repair kit,1,EA,6900.00
+20,ITEM-00020,Filter cartridge,2,EA,230.00
+21,ITEM-00021,Field cable kit,3,EA,340.00
+22,ITEM-00022,Connector assembly,4,EA,120.00
+23,ITEM-00023,Mounting bracket,5,EA,85.00
+24,ITEM-00024,Tool service kit,6,EA,1700.00
+25,ITEM-00025,Drive coupling,1,EA,3100.00
+26,ITEM-00026,Brake assembly,2,EA,8800.00
+27,ITEM-00027,Power supply,3,EA,760.00
+28,ITEM-00028,Network switch,4,EA,2100.00
+29,ITEM-00029,Position sensor,5,EA,680.00
+30,ITEM-00030,Signal conditioner,6,EA,940.00
+31,ITEM-00031,Fire suppression canister,1,EA,1650.00
+32,ITEM-00032,Alarm beacon,2,EA,390.00
+33,ITEM-00033,Fluid manifold,3,EA,4500.00
+34,ITEM-00034,Check valve,4,EA,840.00
+35,ITEM-00035,Compressor service kit,5,EA,7200.00
+36,ITEM-00036,Lubrication pack,6,EA,190.00
+37,ITEM-00037,Cable tray section,1,EA,160.00
+38,ITEM-00038,Grounding kit,2,EA,260.00
+39,ITEM-00039,Junction box,3,EA,540.00
+40,ITEM-00040,Terminal block set,4,EA,75.00
+41,ITEM-00041,Pressure hose,5,EA,430.00
+42,ITEM-00042,Flow-control insert,6,EA,1100.00
+43,ITEM-00043,Pump motor,1,EA,12500.00
+44,ITEM-00044,Valve actuator,2,EA,3600.00
+45,ITEM-00045,Field repair pack,3,EA,820.00
+46,ITEM-00046,Inspection kit,4,EA,460.00
+47,ITEM-00047,Calibration kit,5,EA,2100.00
+48,ITEM-00048,Commissioning spares,6,EA,5200.00

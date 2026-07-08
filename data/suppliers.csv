@@ -1,0 +1,13 @@
+SUPPLIER_ID,SUPPLIER_NUMBER,SUPPLIER_NAME,STATUS,DEFAULT_CURRENCY
+1,SUP-0001,Summit Industrial Supply,ACTIVE,USD
+2,SUP-0002,Blue River Equipment,ACTIVE,USD
+3,SUP-0003,High Plains Controls,ACTIVE,USD
+4,SUP-0004,Northstar Mechanical,ACTIVE,USD
+5,SUP-0005,Pioneer Automation,ACTIVE,USD
+6,SUP-0006,Canyon Field Services,ACTIVE,USD
+7,SUP-0007,Redwood Process Systems,ACTIVE,USD
+8,SUP-0008,Atlas Component Works,ACTIVE,USD
+9,SUP-0009,Meridian Safety Products,ACTIVE,USD
+10,SUP-0010,Frontier Electrical Supply,ACTIVE,USD
+11,SUP-0011,Prairie Fluid Systems,ACTIVE,USD
+12,SUP-0012,Coastal Instrumentation,ACTIVE,USD

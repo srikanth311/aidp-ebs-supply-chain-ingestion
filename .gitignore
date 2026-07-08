@@ -1,0 +1,20 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+
+# Oracle wallets and credentials are always local-only.
+wallet/*
+!wallet/README.md
+*.pem
+*.p12
+*.sso
+*.jks
+
+# Local execution output.
+logs/
+output/
+*.log

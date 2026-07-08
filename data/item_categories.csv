@@ -1,0 +1,7 @@
+CATEGORY_ID,CATEGORY_CODE,CATEGORY_NAME
+1,MECH,Mechanical Components
+2,ELEC,Electrical and Controls
+3,INST,Instrumentation
+4,SAFE,Safety Equipment
+5,FLUID,Fluid and Pressure Control
+6,FIELD,Field Service Materials
